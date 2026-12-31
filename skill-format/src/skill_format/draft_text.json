@@ -1,0 +1,228 @@
+{
+  "sentences": {
+    "step_name": {
+      "en": "Step {step}",
+      "fr": "Étape {step}",
+      "zh-Hant": "步驟 {step}"
+    },
+    "timed_step_name": {
+      "en": "Step {step} ({start:.2f}-{end:.2f}s)",
+      "fr": "Étape {step} ({start:.2f}-{end:.2f}s)",
+      "zh-Hant": "步驟 {step}（{start:.2f}-{end:.2f}s）"
+    },
+    "operation_step": {
+      "en": "Action step ({start:.2f}-{end:.2f}s)",
+      "fr": "Étape d’action ({start:.2f}-{end:.2f}s)",
+      "zh-Hant": "操作步驟 ({start:.2f}-{end:.2f}s)"
+    },
+    "parameter": {
+      "en": "Adjustable parameter derived from the demonstration measurements ({name}).",
+      "fr": "Paramètre réglable issu des mesures de la démonstration ({name}).",
+      "zh-Hant": "由示教量測導出的可調參數（{name}）。"
+    },
+    "skill_goal": {
+      "en": "{mode} demonstration skill ({steps} steps)",
+      "fr": "Compétence issue de la démonstration {mode} ({steps} étapes)",
+      "zh-Hant": "{mode} 示教技能（{steps} 步）"
+    },
+    "default_skill_goal": {
+      "en": "Synthesized skill for task class '{task_class}'.",
+      "fr": "Compétence synthétisée pour la catégorie de tâche « {task_class} ».",
+      "zh-Hant": "Synthesized skill for task class '{task_class}'."
+    },
+    "synthetic_hint": {
+      "en": "Synthetic human demonstration ({task_class}) for SeeDo dry runs, tests and benchmarks.",
+      "fr": "Démonstration humaine synthétique ({task_class}) pour les essais à blanc, les tests et les bancs d’essai SeeDo.",
+      "zh-Hant": "合成 human-mode 示教（{task_class}）：SeeDo dry-run / 測試 / benchmark 用。"
+    },
+    "skill_when": {
+      "en": "Use when the task is “{what}”.",
+      "fr": "À utiliser pour cette tâche : « {what} ».",
+      "zh-Hant": "要做「{what}」時使用。"
+    },
+    "workpiece": {"en": "workpiece", "fr": "pièce", "zh-Hant": "工件"},
+    "causal_proposal": {"en": "Causal proposal", "fr": "Proposition causale", "zh-Hant": "因果提案"},
+    "securing_part": {
+      "en": "{source} secures {target}",
+      "fr": "{source} fixe {target}",
+      "zh-Hant": "{source} 固定 {target}"
+    },
+    "sequential_dependency": {
+      "en": "Sequential dependency (simulated linear chain)",
+      "fr": "Dépendance séquentielle (chaîne linéaire simulée)",
+      "zh-Hant": "順序依賴（fake 模板:線性鏈）"
+    },
+    "describe_segment": {
+      "en": "Describe in one short sentence what the person does between {start:.2f}s and {end:.2f}s of this {hint} demonstration.",
+      "fr": "Décrivez en une courte phrase en français ce que fait la personne entre {start:.2f}s et {end:.2f}s dans cette démonstration ({hint}).",
+      "zh-Hant": "Describe in one short sentence what the person does between {start:.2f}s and {end:.2f}s of this {hint} demonstration."
+    },
+    "default_task_hint": {
+      "en": "human manipulation",
+      "fr": "manipulation humaine",
+      "zh-Hant": "human manipulation"
+    },
+    "condition_prompt": {
+      "en": "You annotate human demonstrations. Describe the change between the precondition and postcondition of the following step in one English sentence. Reply with just the sentence.\nStep: {what}\nMain object: {obj}",
+      "fr": "Vous annotez des démonstrations humaines. Décrivez le changement entre la précondition et la postcondition de l’étape suivante en une phrase en français. Répondez uniquement par cette phrase.\nÉtape : {what}\nObjet principal : {obj}",
+      "zh-Hant": "你是人類示範標註器。請用一句中文描述以下步驟的前置與後置狀態變化，只回一句話，不要列點。\n步驟：{what}\n主要物件：{obj}"
+    },
+    "computer_teardown": {
+      "en": "Computer teardown: keep power disconnected, use ESD protection, avoid crushing circuit boards and connectors, and reduce speed when people are present.",
+      "fr": "Démontage d’un ordinateur : garder l’alimentation débranchée, utiliser une protection antistatique, éviter d’écraser les circuits et les connecteurs et ralentir en présence de personnes.",
+      "zh-Hant": "電腦拆解：全程斷電、佩戴 ESD 防護，避免壓損電路板與連接器，人員在場時放慢速度。"
+    },
+    "ct-sf-power-off": {
+      "en": "Disconnect power: keep the device disconnected throughout disassembly. Never work on a powered device.",
+      "fr": "Couper l’alimentation : l’appareil doit rester hors tension pendant tout le démontage. Il est interdit d’intervenir sur un appareil sous tension.",
+      "zh-Hant": "全程斷電:拆解全程設備必須保持斷電,嚴禁在帶電狀態下作業。"
+    },
+    "ct-sf-power-off-t": {
+      "en": "The device is still powered.",
+      "fr": "L’appareil est toujours sous tension.",
+      "zh-Hant": "設備仍處於帶電狀態。"
+    },
+    "ct-sf-no-live-work": {
+      "en": "No live work: do not connect, disconnect or touch any live terminal or ribbon cable until power has been confirmed off.",
+      "fr": "Aucun travail sous tension : ne pas brancher, débrancher ni toucher de borne ou de nappe sous tension avant d’avoir confirmé la coupure de l’alimentation.",
+      "zh-Hant": "禁帶電操作:在確認斷電前,不得插拔或接觸任何帶電端子與排線。"
+    },
+    "ct-sf-no-live-work-t": {
+      "en": "A tool or gripper touches a potentially live terminal.",
+      "fr": "Un outil ou une pince touche une borne potentiellement sous tension.",
+      "zh-Hant": "工具或夾爪接觸疑似帶電端子。"
+    },
+    "ct-sf-esd": {
+      "en": "ESD protection: wear a properly grounded antistatic wrist strap before handling components to prevent electrostatic damage.",
+      "fr": "Protection antistatique : porter un bracelet antistatique correctement relié à la terre avant de manipuler les composants pour éviter tout dommage électrostatique.",
+      "zh-Hant": "ESD 防護:操作前須佩戴防靜電腕帶並妥善接地,避免靜電損壞元件。"
+    },
+    "ct-sf-esd-t": {
+      "en": "The operator has not confirmed ESD grounding.",
+      "fr": "L’opérateur n’a pas confirmé la mise à la terre antistatique.",
+      "zh-Hant": "操作員未確認 ESD 接地。"
+    },
+    "ct-sf-grip-force": {
+      "en": "Grip force limit: keep the gripper within its force limit to avoid damaging circuit boards and connectors.",
+      "fr": "Limite de force de serrage : respecter la limite de force de la pince pour éviter d’endommager les circuits imprimés et les connecteurs.",
+      "zh-Hant": "夾持力上限:夾爪夾持力不得超過上限,避免壓損電路板與連接器。"
+    },
+    "ct-sf-grip-force-t": {
+      "en": "The gripper exceeds its safe force limit.",
+      "fr": "La pince dépasse sa limite de force de sécurité.",
+      "zh-Hant": "夾爪夾持力超過安全上限。"
+    },
+    "ct-sf-coop-speed": {
+      "en": "Collaborative speed limit: when anyone enters the collaborative workspace, keep the end effector within the safe collaborative speed limit.",
+      "fr": "Limite de vitesse collaborative : si une personne entre dans la zone de travail collaborative, respecter la limite de vitesse de sécurité de l’effecteur.",
+      "zh-Hant": "協作限速:人員進入協作區時,末端速度不得超過協作安全上限。"
+    },
+    "ct-sf-coop-speed-t": {
+      "en": "A person is in the collaborative workspace.",
+      "fr": "Une personne se trouve dans la zone de travail collaborative.",
+      "zh-Hant": "人員位於協作工作區內。"
+    },
+    "attention.action": {
+      "en": "Select the action for this step. It could not be identified.",
+      "fr": "L’action de cette étape n’a pas été reconnue. Précisez-la.",
+      "zh-Hant": "沒認出這一步做的是哪個動作，請補上"
+    },
+    "attention.target": {
+      "en": "Select the part used in this step. It could not be identified.",
+      "fr": "La pièce de cette étape n’a pas été reconnue. Précisez-la.",
+      "zh-Hant": "沒認出這一步動的是哪個零件，請補上"
+    },
+    "attention.part_type": {
+      "en": "Unknown part type. Under “Parts”, select a type for “{name}”.",
+      "fr": "Type de pièce inconnu. Dans « Pièces », choisissez un type pour « {name} ».",
+      "zh-Hant": "沒認出是哪種零件，請到「零件」替「{name}」選種類"
+    },
+    "attention.select_part": {
+      "en": "Select a part for this step, not the motherboard.",
+      "fr": "Choisissez une pièce pour cette étape, pas la carte mère.",
+      "zh-Hant": "這一步要選零件，不能選主機板"
+    },
+    "attention.demo_model": {
+      "en": "Specify the product model used in the demo{suffix}.",
+      "fr": "Précisez le modèle utilisé pour la démonstration{suffix}.",
+      "zh-Hant": "請補上示範使用的產品型號{suffix}。"
+    },
+    "attention.unknown_model": {
+      "en": "No matching product for {brand} {model}{suffix}. Select the motherboard under “Demo source”.",
+      "fr": "Aucun produit trouvé pour {brand} {model}{suffix}. Choisissez la carte mère dans « Source de la démonstration ».",
+      "zh-Hant": "「{brand} {model}」沒有對到產品型號{suffix}，請到「示範來源」選主機板型號"
+    }
+  },
+  "conditions": {
+    "ui.cond.reachable": {
+      "en": "Precondition (reachable:{obj}): the robot arm must be able to reach {obj}; step purpose: {purpose}",
+      "fr": "Précondition (reachable:{obj}) : le bras robotisé doit pouvoir atteindre {obj} ; but de l’étape : {purpose}",
+      "zh-Hant": "前置（reachable:{obj}）：機械臂需可達 {obj}；本步目的：{purpose}"
+    },
+    "ui.cond.object_present": {
+      "en": "Precondition (object_present:{obj}): {obj} must be visibly present",
+      "fr": "Précondition (object_present:{obj}) : la présence de {obj} doit être confirmée visuellement",
+      "zh-Hant": "前置（object_present:{obj}）：{obj} 須在視野中可確認在場"
+    },
+    "ui.cond.disconnected": {
+      "en": "Postcondition (disconnected:{obj}): after {action}, {obj} must be disconnected",
+      "fr": "Postcondition (disconnected:{obj}) : après {action}, {obj} doit être déconnecté",
+      "zh-Hant": "後置（disconnected:{obj}）：{action} 完成後 {obj} 應已斷開連接"
+    },
+    "ui.cond.detached": {
+      "en": "Postcondition (detached:{obj}): after {action}, {obj} must be detached",
+      "fr": "Postcondition (detached:{obj}) : après {action}, {obj} doit être détaché",
+      "zh-Hant": "後置（detached:{obj}）：{action} 完成後 {obj} 應已脫離固定"
+    },
+    "ui.cond.fastener_removed": {
+      "en": "Postcondition (fastener_removed:{obj}): after {action}, the fastener on {obj} must be removed",
+      "fr": "Postcondition (fastener_removed:{obj}) : après {action}, la fixation de {obj} doit être retirée",
+      "zh-Hant": "後置（fastener_removed:{obj}）：{action} 完成後 {obj} 緊固件應已卸除"
+    },
+    "ui.cond.released": {
+      "en": "Postcondition (released:{obj}): after {action}, the latch on {obj} must be released",
+      "fr": "Postcondition (released:{obj}) : après {action}, le loquet de {obj} doit être libéré",
+      "zh-Hant": "後置（released:{obj}）：{action} 完成後 {obj} 扣件應已鬆開"
+    },
+    "ui.cond.removed": {
+      "en": "Postcondition (removed:{obj}): after {action}, {obj} must be removed from its original position",
+      "fr": "Postcondition (removed:{obj}) : après {action}, {obj} doit avoir été retiré de sa position initiale",
+      "zh-Hant": "後置（removed:{obj}）：{action} 完成後 {obj} 應已移離原位"
+    },
+    "ui.cond.effect": {
+      "en": "Postcondition ({predicate}:{obj}): after {action}, the expected effect on {obj} must be achieved",
+      "fr": "Postcondition ({predicate}:{obj}) : après {action}, l’effet attendu sur {obj} doit être obtenu",
+      "zh-Hant": "後置（{predicate}:{obj}）：{action} 完成後 {obj} 應已達成效果"
+    },
+    "ui.cond.released_short": {
+      "en": "Postcondition: the latch on {obj} is released",
+      "fr": "Postcondition : le loquet de {obj} est libéré",
+      "zh-Hant": "後置：{obj} 扣件已鬆開"
+    },
+    "ui.cond.carry": {
+      "en": "Precondition: inherits {predicate} from {prev}; {rationale}",
+      "fr": "Précondition : reprend {predicate} de {prev} ; {rationale}",
+      "zh-Hant": "前置：承接 {prev} 的 {predicate}；{rationale}"
+    },
+    "ui.cond.pre_summary": {
+      "en": "Precondition ({predicate}:{label}): {summary}",
+      "fr": "Précondition ({predicate}:{label}) : {summary}",
+      "zh-Hant": "前置條件（{predicate}:{label}）：{summary}"
+    },
+    "ui.cond.post_summary": {
+      "en": "Postcondition ({predicate}:{label}): {summary}",
+      "fr": "Postcondition ({predicate}:{label}) : {summary}",
+      "zh-Hant": "後置條件（{predicate}:{label}）：{summary}"
+    }
+  },
+  "condition_slots": {
+    "en": {"obj": "[^)]+", "label": "[^)]+", "predicate": "[^:)]+", "action": ".+", "prev": "\\S+", "purpose": ".*", "rationale": ".*", "summary": ".*"},
+    "fr": {"obj": "[^)]+", "label": "[^)]+", "predicate": "[^:)]+", "action": ".+", "prev": "\\S+", "purpose": ".*", "rationale": ".*", "summary": ".*"},
+    "zh-Hant": {"obj": "[^）]+", "label": "[^）]+", "predicate": "[^:）]+", "action": ".+", "prev": "\\S+", "purpose": ".*", "rationale": ".*", "summary": ".*"}
+  },
+  "condition_slot_overrides": {
+    "ui.cond.carry": {"predicate": "\\S+"},
+    "ui.cond.released_short": {"obj": ".+"}
+  },
+  "trailing_punctuation": "[。．.！!？?；;，,、\\s]+$"
+}

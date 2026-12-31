@@ -1,0 +1,34 @@
+[project]
+name = "skill-synthesizer"
+version = "0.33.0"
+description = "Turn a recorded demonstration into a draft skill specification."
+license = "GPL-3.0-only"
+requires-python = ">=3.12"
+dependencies = [
+    "skill-format==0.33.0",
+    "skill-recorder==0.33.0",
+    "pydantic>=2.7",
+    "jsonschema>=4.21",
+    "pyyaml>=6.0",
+    "openai>=2.44,<3",
+    "httpx>=0.27",
+    "certifi",
+    "typer>=0.12",
+]
+
+[project.entry-points."skill.commands"]
+synth = "skill_synthesizer.cli:app"
+probe = "skill_synthesizer.ai_models.doctor_command:app"
+
+[project.entry-points."skill.task_lists"]
+task_rules = "skill_synthesizer.parts_catalog:task_rules"
+demo_short_names = "skill_synthesizer.task_domains.registry:demo_short_names"
+
+[tool.uv.sources]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/skill_synthesizer"]

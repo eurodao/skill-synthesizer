@@ -1,0 +1,49 @@
+{
+  "actions": [
+    {"action_id": "press_latch", "definition": "Example: press the tab to free the module.", "result": "released"},
+    {"action_id": "grasp_and_place", "definition": "Example: move the loose part to a tray.", "result": "removed"},
+    {"action_id": "pull_lever", "definition": "Example: raise the socket arm.", "result": "released"},
+    {"action_id": "open_cover", "definition": "Example: swing the plate clear.", "result": "released"},
+    {"action_id": "unscrew", "definition": "Example: loosen the retaining screw.", "result": "released"},
+    {"action_id": "inspect", "definition": "Example: check that the tray is empty.", "result": "unchanged"}
+  ],
+  "part_types": [
+    {
+      "type_id": "motherboard",
+      "names": {"zh": "範例主板", "en": "Example board"},
+      "aliases": ["motherboard"]
+    },
+    {
+      "type_id": "ram_slot_latch",
+      "names": {"zh": "範例記憶體卡扣", "en": "Example memory tab"},
+      "holds_type_ids": ["ram"]
+    },
+    {
+      "type_id": "ram",
+      "names": {"zh": "範例記憶體", "en": "Example memory module"},
+      "aliases": ["sample DIMM"]
+    },
+    {
+      "type_id": "cpu_socket_lever",
+      "names": {"zh": "範例插座拉桿", "en": "Example socket arm"},
+      "holds_type_ids": ["cpu_socket_load_plate"]
+    },
+    {
+      "type_id": "cpu_socket_load_plate",
+      "names": {"zh": "範例插座壓板", "en": "Example socket plate"},
+      "holds_type_ids": ["cpu"]
+    },
+    {
+      "type_id": "cpu",
+      "names": {"zh": "範例處理器", "en": "Example processor"}
+    },
+    {
+      "type_id": "screw",
+      "names": {"zh": "範例固定螺絲", "en": "Example retaining screw"},
+      "holds_type_ids": ["motherboard"]
+    }
+  ],
+  "motherboards": [
+    {"product_model_id": "sample-board", "model": "Example Board A1", "family": "example_boards"}
+  ]
+}

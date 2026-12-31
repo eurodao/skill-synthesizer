@@ -1,0 +1,22 @@
+{
+  "examples": [
+    {
+      "name": "order_chinese_and_40.0",
+      "file_text": "{\n \"steps\": [\n  {\n   \"name\": \"\u6309\u5361\u6263\",\n   \"id\": \"s1\"\n  }\n ],\n \"limit\": {\n  \"unit\": \"N\",\n  \"max\": 40.0\n },\n \"count\": 40,\n \"none\": null,\n \"ok\": true\n}",
+      "text_to_hash": "{\"count\":40,\"limit\":{\"max\":40.0,\"unit\":\"N\"},\"none\":null,\"ok\":true,\"steps\":[{\"id\":\"s1\",\"name\":\"\u6309\u5361\u6263\"}]}",
+      "content_hash": "sha256:5724ff23806a5f53128d3bb47edb240189f44efad4124fdc61f7705e1e854f9c"
+    },
+    {
+      "name": "quotes_newline_slash_and_small_number",
+      "file_text": "{\n \"b\": \"a \\\"quoted\\\" / back\\\\slash\\nnext\\tline \\u0001\",\n \"a\": [],\n \"c\": {},\n \"d\": 0.25\n}",
+      "text_to_hash": "{\"a\":[],\"b\":\"a \\\"quoted\\\" / back\\\\slash\\nnext\\tline \\u0001\",\"c\":{},\"d\":0.25}",
+      "content_hash": "sha256:32db25d4b0db453fc1ce5a7b24f895858ba9224021e06f569e413b45f4fa5a1d"
+    },
+    {
+      "name": "execution_steps.example.json / content",
+      "file_text": "{\n \"format\": \"execution_steps/2\",\n \"product_model_ids\": [\n  \"sample-board\"\n ],\n \"status\": \"in_use\",\n \"skill\": {\n  \"id\": \"skill-example-remove-badge\",\n  \"version\": \"0.1.0\",\n  \"sha256\": \"0000000000000000000000000000000000000000000000000000000000000000\",\n  \"approved_by\": \"Example Engineer\"\n },\n \"parts\": [\n  {\n   \"type_id\": \"badge\",\n   \"status\": \"taught\",\n   \"steps\": [\n    {\n     \"step_id\": \"s1\",\n     \"action\": \"unscrew\",\n     \"target_type_id\": \"screw\",\n     \"target_object_id\": \"o-badge-screw\",\n     \"purpose\": \"clear_the_way\",\n     \"after_step_ids\": [],\n     \"on_failure\": \"abort\",\n     \"instruction\": \"Loosen the captive screw on the blue badge of Example Board A1.\"\n    },\n    {\n     \"step_id\": \"s2\",\n     \"action\": \"grasp_and_place\",\n     \"target_type_id\": \"badge\",\n     \"target_object_id\": \"o-blue-badge\",\n     \"purpose\": \"take_part_out\",\n     \"after_step_ids\": [\n      \"s1\"\n     ],\n     \"on_failure\": \"request_person\",\n     \"instruction\": \"Lift the blue badge off the board and place it in the sample tray.\"\n    }\n   ]\n  }\n ]\n}",
+      "text_to_hash": "{\"format\":\"execution_steps/2\",\"parts\":[{\"status\":\"taught\",\"steps\":[{\"action\":\"unscrew\",\"after_step_ids\":[],\"instruction\":\"Loosen the captive screw on the blue badge of Example Board A1.\",\"on_failure\":\"abort\",\"purpose\":\"clear_the_way\",\"step_id\":\"s1\",\"target_object_id\":\"o-badge-screw\",\"target_type_id\":\"screw\"},{\"action\":\"grasp_and_place\",\"after_step_ids\":[\"s1\"],\"instruction\":\"Lift the blue badge off the board and place it in the sample tray.\",\"on_failure\":\"request_person\",\"purpose\":\"take_part_out\",\"step_id\":\"s2\",\"target_object_id\":\"o-blue-badge\",\"target_type_id\":\"badge\"}],\"type_id\":\"badge\"}],\"product_model_ids\":[\"sample-board\"],\"skill\":{\"approved_by\":\"Example Engineer\",\"id\":\"skill-example-remove-badge\",\"sha256\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"version\":\"0.1.0\"},\"status\":\"in_use\"}",
+      "content_hash": "sha256:bd72f04093f3caca00dbc99b1a698e826b45941f2c2004ae2693adc1a4b4da6f"
+    }
+  ]
+}
